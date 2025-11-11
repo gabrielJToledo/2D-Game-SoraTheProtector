@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 414db6e5095fb984dbd2ebcd562d3e9b, type: 3}
+  m_Name: Level_1
+  m_EditorClassIdentifier: 
+  levelNumber: 1
+  levelName: "Calabou\xE7o do Caralho"
+  floorTiles:
+  - {fileID: 11400000, guid: d8b0d7fe0ff544a49b75d3724d02e09f, type: 2}
+  - {fileID: 11400000, guid: 69497f95bb1bd4940a8397f398b881e2, type: 2}
+  wallTopTile: {fileID: 11400000, guid: f4428dfeab6023246934bd10074a2e6f, type: 2}
+  wallBottomTile: {fileID: 11400000, guid: f317f2029d271ca4f99f319532dd5f69, type: 2}
+  wallLeftTile: {fileID: 11400000, guid: 39c40dad45da8df458b6c41d75db4430, type: 2}
+  wallRightTile: {fileID: 11400000, guid: b3078173da4f099409144c286da0b49c, type: 2}
+  wallTopLeftTile: {fileID: 11400000, guid: 7fa8e47a88f6bf04f9368b7dce2fa2ba, type: 2}
+  wallTopRightTile: {fileID: 11400000, guid: b3078173da4f099409144c286da0b49c, type: 2}
+  wallBottomLeftTile: {fileID: 11400000, guid: cfe1f8e9ec9e0654190e54a4cff913b5, type: 2}
+  wallBottomRightTile: {fileID: 11400000, guid: ab795dcca071a4744afe5cf1be751568, type: 2}
+  corridorWallLeftTile: {fileID: 11400000, guid: 39c40dad45da8df458b6c41d75db4430, type: 2}
+  corridorWallRightTile: {fileID: 11400000, guid: b3078173da4f099409144c286da0b49c, type: 2}
+  corridorWallTopTile: {fileID: 11400000, guid: 49520eb45ed1a7947b6fb5260566060b, type: 2}
+  corridorWallBottomTile: {fileID: 11400000, guid: 4bfb013dcb2e99b4da995a80adb19a08, type: 2}
+  corridorInnerCornerTopLeftTile: {fileID: 11400000, guid: 515c035c2f175484bbc9babf6c624ff1, type: 2}
+  corridorInnerCornerTopRightTile: {fileID: 11400000, guid: f4428dfeab6023246934bd10074a2e6f, type: 2}
+  corridorInnerCornerBottomLeftTile: {fileID: 11400000, guid: fb9c77f610c3f8a4d882675bc8ffb41f, type: 2}
+  corridorInnerCornerBottomRightTile: {fileID: 11400000, guid: 3a9646bf7a1c2ea4189f1ad16d65f8b1, type: 2}
+  corridorOuterCornerTopLeftTile: {fileID: 11400000, guid: ab795dcca071a4744afe5cf1be751568, type: 2}
+  corridorOuterCornerTopRightTile: {fileID: 11400000, guid: cfe1f8e9ec9e0654190e54a4cff913b5, type: 2}
+  corridorOuterCornerBottomLeftTile: {fileID: 11400000, guid: cdce5ba0db44f734ab39ce4a999fed0f, type: 2}
+  corridorOuterCornerBottomRightTile: {fileID: 11400000, guid: 9c25d675576a5544498c4a47ab263975, type: 2}
+  corridorCapTopTile: {fileID: 11400000, guid: a28bcebe530efc749a91d3782c5d7fdd, type: 2}
+  corridorCapBottomTile: {fileID: 11400000, guid: 96b41881b0705a34c8acde41ab7f2d7b, type: 2}
+  corridorCapLeftTile: {fileID: 11400000, guid: 97ba0fc7366fa8e48ab43a82899ad635, type: 2}
+  corridorCapRightTile: {fileID: 11400000, guid: 031e0ab12b94f4043b0b19c14f617b17, type: 2}
+  doorWallTopLeftTile: {fileID: 11400000, guid: 515c035c2f175484bbc9babf6c624ff1, type: 2}
+  doorWallTopRightTile: {fileID: 11400000, guid: 515c035c2f175484bbc9babf6c624ff1, type: 2}
+  doorWallTopTopTile: {fileID: 11400000, guid: b6661fa20bcb5ca4b8fe885bc8fe4bad, type: 2}
+  doorWallTopBottomTile: {fileID: 11400000, guid: 4cb44672238c2314a8f44867fee594ba, type: 2}
+  doorWallBottomLeftTile: {fileID: 11400000, guid: fb9c77f610c3f8a4d882675bc8ffb41f, type: 2}
+  doorWallBottomRightTile: {fileID: 11400000, guid: b054faa9070e35b41a82f41e71b79fe8, type: 2}
+  doorWallBottomTopTile: {fileID: 11400000, guid: ea660fda28fd488498c29ea64d76ee5e, type: 2}
+  doorWallBottomBottomTile: {fileID: 11400000, guid: 6c278bcccae2cb04c99fe148f02f44e2, type: 2}
+  doorWallLeftLeftTile: {fileID: 0}
+  doorWallLeftRightTile: {fileID: 0}
+  doorWallLeftTopTile: {fileID: 11400000, guid: 49520eb45ed1a7947b6fb5260566060b, type: 2}
+  doorWallLeftBottomTile: {fileID: 11400000, guid: fb9c77f610c3f8a4d882675bc8ffb41f, type: 2}
+  doorWallRightLeftTile: {fileID: 0}
+  doorWallRightRightTile: {fileID: 0}
+  doorWallRightTopTile: {fileID: 11400000, guid: c511f7eb5de383441b034b3d8768fb4a, type: 2}
+  doorWallRightBottomTile: {fileID: 11400000, guid: 3a9646bf7a1c2ea4189f1ad16d65f8b1, type: 2}
+  enemyPrefabs:
+  - {fileID: 8745995097130900046, guid: 708f902e882bb37479f46d759ee430e7, type: 3}
+  - {fileID: 8745995097130900046, guid: 56269be3cdc2ec740b2d38b92889d069, type: 3}
+  - {fileID: 8745995097130900046, guid: 580890eeb6362cf4ba133e959ef813d4, type: 3}
+  - {fileID: 8745995097130900046, guid: 4de26daf8a765a740b4338094cebcf8d, type: 3}
+  bossPrefab: {fileID: 8745995097130900046, guid: 54f6249fa4db00d4a8d151274d2aaa82, type: 3}
+  difficultyMultiplier: 1.26
+  enemiesPerRoom: 2
+  enemiesPerBossRoom: 4
+  weaponPool:
+  - {fileID: 11400000, guid: 08ac1cc7c7aaa674dad3ec7c8fab9510, type: 2}
+  chestSpawnChance: 0.5
+  maxChestsPerRoom: 2
+  decorationPrefabs: []
+  decorationsPerRoom: 5
+  decorationTypes:
+  - prefab: {fileID: 5514616793734010377, guid: 7bb8edab26787ff438c6d5f1a415331d, type: 3}
+    placement: 0
+    allowedWalls: 1
+    spawnChance: 1
+    sortingLayerName: Items
+    sortingOrderOffset: 1
+  - prefab: {fileID: 5514616793734010377, guid: 6e2059b4ebaf32747b1a44f13b7af0ab, type: 3}
+    placement: 1
+    allowedWalls: -1
+    spawnChance: 1
+    sortingLayerName: Items
+    sortingOrderOffset: 1
+  numberOfRooms: 7
+  minRoomSize: 6
+  maxRoomSize: 12
+  bossRoomMinSize: 18
+  bossRoomMaxSize: 24

@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 414db6e5095fb984dbd2ebcd562d3e9b, type: 3}
+  m_Name: Level_2
+  m_EditorClassIdentifier: 
+  levelNumber: 2
+  levelName: "N\xEDvel 2"
+  floorTiles:
+  - {fileID: 11400000, guid: e9306d67dc5be124881770bda63b842f, type: 2}
+  wallTopTile: {fileID: 0}
+  wallBottomTile: {fileID: 0}
+  wallLeftTile: {fileID: 0}
+  wallRightTile: {fileID: 0}
+  wallTopLeftTile: {fileID: 0}
+  wallTopRightTile: {fileID: 0}
+  wallBottomLeftTile: {fileID: 0}
+  wallBottomRightTile: {fileID: 0}
+  corridorWallLeftTile: {fileID: 0}
+  corridorWallRightTile: {fileID: 0}
+  corridorWallTopTile: {fileID: 0}
+  corridorWallBottomTile: {fileID: 0}
+  cornerInnerTopLeftTile: {fileID: 0}
+  cornerInnerTopRightTile: {fileID: 0}
+  cornerInnerBottomLeftTile: {fileID: 0}
+  cornerInnerBottomRightTile: {fileID: 0}
+  cornerOuterTopLeftTile: {fileID: 0}
+  cornerOuterTopRightTile: {fileID: 0}
+  cornerOuterBottomLeftTile: {fileID: 0}
+  cornerOuterBottomRightTile: {fileID: 0}
+  doorWallTopLeftTile: {fileID: 0}
+  doorWallTopRightTile: {fileID: 0}
+  doorWallTopTopTile: {fileID: 0}
+  doorWallTopBottomTile: {fileID: 0}
+  doorWallBottomLeftTile: {fileID: 0}
+  doorWallBottomRightTile: {fileID: 0}
+  doorWallBottomTopTile: {fileID: 0}
+  doorWallBottomBottomTile: {fileID: 0}
+  doorWallLeftLeftTile: {fileID: 0}
+  doorWallLeftRightTile: {fileID: 0}
+  doorWallLeftTopTile: {fileID: 0}
+  doorWallLeftBottomTile: {fileID: 0}
+  doorWallRightLeftTile: {fileID: 0}
+  doorWallRightRightTile: {fileID: 0}
+  doorWallRightTopTile: {fileID: 0}
+  doorWallRightBottomTile: {fileID: 0}
+  enemyPrefabs:
+  - {fileID: 8745995097130900046, guid: 708f902e882bb37479f46d759ee430e7, type: 3}
+  bossPrefab: {fileID: 0}
+  difficultyMultiplier: 1
+  enemiesPerRoom: 3
+  enemiesPerBossRoom: 12
+  weaponPool:
+  - {fileID: 11400000, guid: 08ac1cc7c7aaa674dad3ec7c8fab9510, type: 2}
+  chestSpawnChance: 1
+  maxChestsPerRoom: 1
+  decorationPrefabs: []
+  decorationsPerRoom: 3
+  decorationTypes: []
+  numberOfRooms: 5
+  minRoomSize: 6
+  maxRoomSize: 12
+  bossRoomMinSize: 18
+  bossRoomMaxSize: 24

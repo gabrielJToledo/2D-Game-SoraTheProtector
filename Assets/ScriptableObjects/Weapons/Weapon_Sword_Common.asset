@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bceba8701a80a8d43bc863ef95916fab, type: 3}
+  m_Name: Weapon_Sword_Common
+  m_EditorClassIdentifier: 
+  weaponName: Iron Sword
+  description: A basic iron sworld
+  weaponSprite: {fileID: 1148315143, guid: 9e0ea3f93d4b9c642adff1625b2316d8, type: 3}
+  weaponPrefab: {fileID: 5208422183097698341, guid: f75ff310d07d518429cf57bb9cf9f3ce, type: 3}
+  rarity: 0
+  baseDamage: 79.8
+  attackSpeed: 1
+  knockbackForce: 3.7
+  knockbackDuration: 0.2
+  strengthBonus: 0
+  agilityBonus: 0
+  magicBonus: 0
+  rarityColor: {r: 0.6226415, g: 0.6226415, b: 0.6226415, a: 1}
